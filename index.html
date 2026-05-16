@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick Solution Tech | Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo-block">
+                <span class="logo-main">Quick</span>
+                <span class="logo-sub">Solution Tech</span>
+            </a>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="partners.html">Our Partners</a></li>
+                    <li><a href="careers.html">Join Us</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+            
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+
+            <a href="https://wa.me/923182086906" target="_blank" class="btn btn-whatsapp">
+                <i class="fab fa-whatsapp"></i> WhatsApp
+            </a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-left">
+                <span class="badge">Next-Gen Software & Design Hub</span>
+                <h2>We Engineer Digital Products That <span class="gradient-text">Perform & Scale</span></h2>
+                <p>Bringing custom high-fidelity code systems, modern motion picture reels, corporate graphics, and hyper-targeted conversion marketing under a singular framework.</p>
+                <div class="hero-actions">
+                    <a href="portfolio.html" class="btn btn-primary">View Our Projects</a>
+                    <a href="contact.html" class="btn btn-outline">Get Custom Quote</a>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="hero-blob"></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="background-color: #f1f5f9;">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge">Comprehensive Expertise</span>
+                <h2>Our Ecosystem of Services</h2>
+                <p>Engineered to handle every facet of your digital brand lifecycle effortlessly.</p>
+            </div>
+            <div class="srv-grid">
+                <div class="srv-card">
+                    <div class="srv-icon"><i class="fa-solid fa-code"></i></div>
+                    <h3>Web Development</h3>
+                    <p>High-speed structural frontends featuring crisp animations, optimal search layout mapping, and flawless device versatility.</p>
+                </div>
+                <div class="srv-card">
+                    <div class="srv-icon"><i class="fa-solid fa-cubes"></i></div>
+                    <h3>Web App Development</h3>
+                    <p>Complex cloud system structures engineered using dynamic real-time data flow pipelines and hardened user verification wrappers.</p>
+                </div>
+                <div class="srv-card">
+                    <div class="srv-icon"><i class="fa-solid fa-bezier-curve"></i></div>
+                    <h3>Graphic Designing</h3>
+                    <p>Premium vector logomarks, extensive system design documentation, and engaging corporate marketing layouts.</p>
+                </div>
+                <div class="srv-card">
+                    <div class="srv-icon"><i class="fa-solid fa-film"></i></div>
+                    <h3>Motion Picture Designing</h3>
+                    <p>Cinematic promotional assets, slick spatial keyframe motion editing, and high-retention vertical marketing clips.</p>
+                </div>
+                <div class="srv-card">
+                    <div class="srv-icon"><i class="fa-solid fa-chart-line"></i></div>
+                    <h3>Social Media Marketing</h3>
+                    <p>Targeted demographic tracking pipelines designed to generate compounding conversion growth loops across ad channels.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <a href="index.html" class="logo-block footer-logo">
+                    <span class="logo-main" style="color:white;">Quick</span>
+                    <span class="logo-sub">Solution Tech</span>
+                </a>
+                <p>Providing high-tier digital engineering solutions globally.</p>
+            </div>
+            <p style="text-align: center; font-size: 12px; color: #64748b;">&copy; 2026 Quick Solution Tech. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const mobileMenuBtn = document.getElementById('mobile-menu');
+        const navMenuLinks = document.querySelector('.nav-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            navMenuLinks.classList.toggle('mobile-active');
+            
+            // Instantly transition icon design states 
+            const menuIcon = mobileMenuBtn.querySelector('i');
+            if(navMenuLinks.classList.contains('mobile-active')) {
+                menuIcon.className = 'fa-solid fa-xmark';
+            } else {
+                menuIcon.className = 'fa-solid fa-bars';
+            }
+        });
+    </script>
+
+</body>
+</html>
